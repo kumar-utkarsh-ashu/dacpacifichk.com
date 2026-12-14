@@ -22,7 +22,7 @@ export default function CargoGallery() {
           </h2>
           <div className="w-16 h-1 bg-crimson mx-auto rounded-full"></div>
           <p className="text-slate-muted text-sm leading-relaxed">
-            Everyday freight handling, airport palletization, sea container dispatch, and bonded storage across Bangladesh trade hubs.
+            Everyday freight handling, airport palletization, sea container dispatch, and bonded storage across Hong Kong &amp; China trade hubs.
           </p>
         </div>
 

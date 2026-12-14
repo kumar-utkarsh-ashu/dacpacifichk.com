@@ -10,7 +10,7 @@ export default function WhyChooseUs() {
     },
     {
       title: "Speedy Customs Clearance",
-      desc: "Licensed customs brokers operating on ASYCUDA World at Dhaka airport and Chittagong port, ensuring proper classification and rapid consignment release.",
+      desc: "Licensed customs brokers operating across Hong Kong C&ED and China Customs at HKG airports and Hong Kong/Shenzhen/Guangdong ports, ensuring proper classification and rapid consignment release.",
       icon: <Zap className="w-6 h-6 text-crimson" />,
     },
     {
@@ -20,7 +20,7 @@ export default function WhyChooseUs() {
     },
     {
       title: "Dedicated Account Support",
-      desc: "Direct single-point-of-contact logistics managers in Dhaka coordinating shipment schedules, status updates, and customized documentation requirements.",
+      desc: "Direct single-point-of-contact logistics managers in Hong Kong coordinating shipment schedules, status updates, and customized documentation requirements.",
       icon: <Headphones className="w-6 h-6 text-crimson" />,
     },
   ];

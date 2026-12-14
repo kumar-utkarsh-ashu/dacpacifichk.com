@@ -13,8 +13,8 @@ import {
 import { servicesData } from "@/data/services";
 
 export const metadata = {
-  title: "Logistics Services | DAC Pacific - Dhaka Freight Forwarding",
-  description: "Comprehensive freight solutions including Air Freight, Ocean Container (FCL/LCL), Customs Brokerage, and Inland Warehousing in Bangladesh.",
+  title: "Logistics Services | DAC Pacific Limited - Hong Kong & China Freight Forwarding",
+  description: "Comprehensive freight solutions including Air Freight via HKG, Ocean Container (FCL/LCL) across Hong Kong, Shenzhen & Guangdong ports, Customs Brokerage, and Bonded Warehousing.",
 };
 
 export default function ServicesPage() {
@@ -47,7 +47,7 @@ export default function ServicesPage() {
               Logistics Services
             </h1>
             <p className="text-base sm:text-lg text-slate-soft leading-relaxed">
-              Tailored air, ocean, customs, and multimodal supply chain services engineered for reliable cargo movement from Bangladesh to global markets.
+              Tailored air, ocean, customs, and multimodal supply chain services engineered for reliable cargo movement from Hong Kong &amp; China to global markets.
             </p>
           </div>
         </div>
@@ -184,7 +184,7 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <h3 className="text-2xl font-bold">Need a Custom Multimodal Logistics Strategy?</h3>
           <p className="text-slate-300 text-sm max-w-2xl mx-auto">
-            Our Dhaka freight specialists can configure multi-vendor consolidation, sea-air transit, or specialized project cargo solutions tailored to your shipment deadlines.
+            Our Hong Kong freight specialists can configure multi-vendor consolidation, sea-air transit, or specialized project cargo solutions tailored to your shipment deadlines.
           </p>
           <div className="pt-2">
             <Link

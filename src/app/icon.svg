@@ -1,0 +1,6 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="#0B2545" stroke="#134074" stroke-width="3" />
+  <path d="M22 68C32 63 40 73 50 68C60 63 68 73 78 68" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" />
+  <path d="M22 46L68 22C74 19.8 80 25.5 77.5 31.5L62 62C60.5 65.5 56 67 52.5 65L38 56L22 46Z" fill="#D90429" />
+  <text x="50" y="54" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="900" font-family="Arial, sans-serif" letter-spacing="1">DAC</text>
+</svg>

@@ -31,7 +31,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-sm leading-relaxed text-slate-300">
-              Your premier supply chain and freight forwarding gateway in Bangladesh. Providing direct air freight, ocean container logistics, licensed customs clearance, and inland transport connecting Dhaka to global trade centers.
+              Your premier supply chain and freight forwarding gateway in Hong Kong &amp; China. Providing direct air freight, ocean container logistics, licensed customs clearance, and bonded warehousing connecting Hong Kong &amp; Greater Bay Area ports to global trade centers.
             </p>
 
             <div className="flex items-center gap-2 text-xs text-slate-300 pt-2 border-t border-navy-light/40">
@@ -97,7 +97,7 @@ export default function Footer() {
                   className="flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors"
                 >
                   <ArrowRight className="w-3.5 h-3.5 text-crimson" />
-                  <span>Contact Dhaka Office</span>
+                  <span>Contact Hong Kong Office</span>
                 </Link>
               </li>
             </ul>
@@ -115,7 +115,7 @@ export default function Footer() {
                   className="flex items-start gap-2 text-slate-300 hover:text-white transition-colors"
                 >
                   <Plane className="w-4 h-4 text-crimson mt-0.5 shrink-0" />
-                  <span>Air Freight Forwarding (DAC Airport)</span>
+                  <span>Air Freight Forwarding (HKG &amp; China Airports)</span>
                 </Link>
               </li>
               <li>
@@ -124,7 +124,7 @@ export default function Footer() {
                   className="flex items-start gap-2 text-slate-300 hover:text-white transition-colors"
                 >
                   <Ship className="w-4 h-4 text-crimson mt-0.5 shrink-0" />
-                  <span>Ocean Freight (FCL / LCL Chittagong)</span>
+                  <span>Ocean Freight (HK, Shenzhen &amp; Guangdong Ports)</span>
                 </Link>
               </li>
               <li>
@@ -148,10 +148,10 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 4: Dhaka Office Details */}
+          {/* Column 4: Hong Kong Office Details */}
           <div className="space-y-4">
             <h3 className="text-white font-bold text-base tracking-wider uppercase border-b border-navy-light pb-2 inline-block">
-              Dhaka Division Office
+              Hong Kong Office
             </h3>
             <div className="space-y-3 text-sm text-slate-300">
               <div className="flex items-start gap-2.5">
@@ -159,7 +159,7 @@ export default function Footer() {
                 <div>
                   <p className="font-semibold text-white">{companyInfo.address.line1}</p>
                   <p>{companyInfo.address.line2}</p>
-                  <p>{companyInfo.address.city} - {companyInfo.address.postalCode}, {companyInfo.address.country}</p>
+                  <p>{companyInfo.address.city}, {companyInfo.address.country}</p>
                   <p className="text-xs text-slate-400 mt-0.5">{companyInfo.address.airportDistance}</p>
                 </div>
               </div>
@@ -199,12 +199,26 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="bg-black/40 border-t border-navy-light/30 py-4 px-4 text-center text-xs text-slate-400">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-          <p>
-            Copyright 2026 DAC Pacific. All Rights Reserved. dacpacifichk.com
-          </p>
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
+            <p>
+              Copyright 2026 DAC Pacific Limited. All Rights Reserved. dacpacifichk.com
+            </p>
+            <span className="hidden sm:inline text-slate-600">|</span>
+            <p className="text-slate-300">
+              Designed and Developed by{" "}
+              <a
+                href="https://mobrilz.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-white hover:text-crimson transition-colors underline underline-offset-2"
+              >
+                MOBRILZ
+              </a>
+            </p>
+          </div>
           <div className="flex items-center space-x-6 text-slate-400">
             <Link href="/about" className="hover:text-white transition-colors">
-              About DAC Pacific
+              About DAC Pacific Limited
             </Link>
             <span>|</span>
             <Link href="/tracking" className="hover:text-white transition-colors">

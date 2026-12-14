@@ -2,9 +2,39 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
+:root,
+html[data-design="v1"] {
   --background: #ffffff;
   --foreground: #0B2545;
+  --color-navy: #0B2545;
+  --color-navy-dark: #07192F;
+  --color-navy-light: #134074;
+  --color-crimson: #D90429;
+  --color-crimson-hover: #B30322;
+  --color-crimson-light: #FDF0F2;
+  --color-slate-marine: #134074;
+  --color-slate-soft: #EEF4F8;
+  --color-slate-muted: #64748B;
+  --color-surface-light: #F8F9FA;
+  --color-surface-card: #FFFFFF;
+  --color-surface-border: #E2E8F0;
+}
+
+html[data-design="v2"] {
+  --background: #FAF9F6;
+  --foreground: #0F172A;
+  --color-navy: #0F172A;
+  --color-navy-dark: #020617;
+  --color-navy-light: #1E293B;
+  --color-crimson: #0D9488;
+  --color-crimson-hover: #0F766E;
+  --color-crimson-light: #CCFBF1;
+  --color-slate-marine: #0F766E;
+  --color-slate-soft: #E2E8F0;
+  --color-slate-muted: #475569;
+  --color-surface-light: #F1F5F9;
+  --color-surface-card: #FFFFFF;
+  --color-surface-border: #CBD5E1;
 }
 
 body {
@@ -12,6 +42,7 @@ body {
   background: var(--background);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 @layer utilities {

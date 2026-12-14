@@ -2,10 +2,9 @@ import React from "react";
 
 export default function PartnerLogos() {
   const partners = [
-    { name: "Global Shipping Partner 01", image: "/images/armach/partner_logo01.jpg" },
-    { name: "Global Shipping Partner 02", image: "/images/armach/partner_logo02.jpg" },
-    { name: "Global Shipping Partner 03", image: "/images/armach/partner_logo03.jpg" },
-    { name: "Global Shipping Partner 04", image: "/images/armach/partner_logo04.jpg" },
+    { name: "Armana Group", image: "/images/armach/partner_logo01.jpg" },
+    { name: "Clotex Labelon", image: "/images/armach/partner_logo03.jpg" },
+    { name: "Rookies Jeans Co.", image: "/images/armach/partner_logo04.jpg" },
   ];
 
   return (

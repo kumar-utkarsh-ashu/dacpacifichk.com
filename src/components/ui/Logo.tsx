@@ -99,13 +99,13 @@ export default function Logo({
               isLight ? "text-white" : "text-navy"
             }`}
           >
-            DAC PACIFIC
+            DAC PACIFIC LIMITED
           </span>
           <span className="w-1.5 h-1.5 rounded-full bg-crimson mb-0.5"></span>
         </div>
         {showTagline && (
           <span className="text-[10px] font-bold text-crimson tracking-wider uppercase mt-1">
-            Dhaka Logistics Division
+            Hong Kong &amp; China Logistics
           </span>
         )}
       </div>

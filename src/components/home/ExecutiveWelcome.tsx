@@ -12,7 +12,7 @@ export default function ExecutiveWelcome() {
           <div className="lg:col-span-7 space-y-6">
             <div className="space-y-2">
               <span className="text-xs font-bold uppercase tracking-widest text-crimson block">
-                Welcome to DAC Pacific
+                Welcome to DAC Pacific Limited
               </span>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy leading-tight">
                 WE PROVIDE FASTEST & AFFORDABLE CARGO SERVICES
@@ -21,11 +21,11 @@ export default function ExecutiveWelcome() {
             </div>
 
             <p className="text-base text-slate-600 leading-relaxed">
-              DAC Pacific (Dhaka Logistics Division) operates as an established, full-service international freight forwarder and multimodal logistics provider based in Bangladesh. We bridge manufacturers, exporters, and multinational trading corporations with primary global consuming markets across North America, Europe, Asia, and the Middle East.
+              DAC Pacific Limited operates as an established, full-service international freight forwarder and multimodal logistics provider headquartered in Hong Kong. We bridge manufacturers, exporters, and multinational trading corporations across Hong Kong &amp; China with primary global consuming markets in North America, Europe, Asia, and the Middle East.
             </p>
 
             <p className="text-base text-slate-600 leading-relaxed">
-              With deep expertise in Bangladesh Ready-Made Garments (RMG), textiles, pharmaceuticals, and perishable goods export procedures, we ensure hassle-free customs clearance, space protection during peak shipping cycles, and continuous cargo visibility from factory departure to destination port arrival.
+              With deep expertise in Ready-Made Garments (RMG), textiles, electronics, and commercial cargo export procedures, we ensure hassle-free customs clearance, space protection during peak shipping cycles, and continuous cargo visibility from factory departure to destination port arrival.
             </p>
 
             {/* Feature Highlights Grid */}
@@ -33,19 +33,19 @@ export default function ExecutiveWelcome() {
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-crimson mt-0.5 shrink-0" />
                 <span className="text-sm font-semibold text-navy">
-                  Hazrat Shahjalal Airport (DAC) Dedicated Clearance
+                  Hong Kong International Airport (HKG) Dedicated Clearance
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-crimson mt-0.5 shrink-0" />
                 <span className="text-sm font-semibold text-navy">
-                  Chittagong Port Feeder & Liner Contracts
+                  Hong Kong, Shenzhen &amp; Guangdong Ports Liner Contracts
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-5 h-5 text-crimson mt-0.5 shrink-0" />
                 <span className="text-sm font-semibold text-navy">
-                  Licensed ASYCUDA Customs Brokers
+                  Licensed HK C&amp;ED &amp; China Customs Brokers
                 </span>
               </div>
               <div className="flex items-start gap-2.5">
@@ -68,7 +68,7 @@ export default function ExecutiveWelcome() {
                 href="/contact"
                 className="inline-flex items-center gap-2 text-crimson hover:text-crimson-hover font-bold text-sm px-4 py-3"
               >
-                <span>Speak to Dhaka Office</span>
+                <span>Speak to Hong Kong Office</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
@@ -80,7 +80,7 @@ export default function ExecutiveWelcome() {
             <div className="relative rounded-2xl overflow-hidden shadow-lg border border-surface-border group">
               <img
                 src="/images/armach/welcome-img.jpg"
-                alt="DAC Pacific Cargo Operations"
+                alt="DAC Pacific Limited Cargo Operations"
                 className="w-full h-64 object-cover object-center group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent"></div>
@@ -112,7 +112,7 @@ export default function ExecutiveWelcome() {
                   </div>
                   <div>
                     <h4 className="text-xs font-bold text-navy uppercase">Customs Compliance</h4>
-                    <p className="text-xs text-slate-muted">Full compliance under Bangladesh NBR ASYCUDA World</p>
+                    <p className="text-xs text-slate-muted">Full compliance under Hong Kong C&amp;ED &amp; China Customs</p>
                   </div>
                 </div>
 

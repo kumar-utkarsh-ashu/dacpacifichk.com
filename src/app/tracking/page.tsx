@@ -68,7 +68,7 @@ export default function TrackingPage() {
               Carrier Track & Trace Directory
             </h1>
             <p className="text-base sm:text-lg text-slate-soft leading-relaxed">
-              Instant access to official container tracking, airline air waybill (AWB) status, and express courier portals for DAC Pacific clients.
+              Instant access to official container tracking, airline air waybill (AWB) status, and express courier portals for DAC Pacific Limited clients.
             </p>
           </div>
         </div>
@@ -223,9 +223,9 @@ export default function TrackingPage() {
               Carrier Tracking Portal Notice
             </span>
             <p>
-              The tracking links above redirect to external portals operated independently by the respective shipping lines, airlines, and courier organizations. DAC Pacific provides this quick-reference directory for the convenience of our clients. For customized milestone reporting or local Chittagong port / Dhaka airport handling assistance, please contact your designated DAC Pacific operations coordinator directly at{" "}
-              <a href="mailto:dinesh@dacpacific.com" className="font-bold underline text-amber-950">
-                dinesh@dacpacific.com
+              The tracking links above redirect to external portals operated independently by the respective shipping lines, airlines, and courier organizations. DAC Pacific Limited provides this quick-reference directory for the convenience of our clients. For customized milestone reporting or local Hong Kong, Shenzhen &amp; Guangdong ports / HKG airport handling assistance, please contact your designated DAC Pacific Limited operations coordinator directly at{" "}
+              <a href="mailto:info@dacpacific.com" className="font-bold underline text-amber-950">
+                info@dacpacific.com
               </a>.
             </p>
           </div>

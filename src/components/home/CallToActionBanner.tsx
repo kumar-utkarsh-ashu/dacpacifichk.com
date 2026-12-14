@@ -10,13 +10,13 @@ export default function CallToActionBanner() {
         <div className="bg-gradient-to-r from-navy via-slate-marine to-navy-dark rounded-2xl p-8 sm:p-12 text-white shadow-xl flex flex-col lg:flex-row justify-between items-center gap-8">
           <div className="space-y-3 max-w-2xl text-center lg:text-left">
             <span className="text-xs font-bold uppercase tracking-widest text-crimson block">
-              Start Shipping With DAC Pacific
+              Start Shipping With DAC Pacific Limited
             </span>
             <h3 className="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
               Ready to Streamline Your International Logistics?
             </h3>
             <p className="text-sm sm:text-base text-slate-soft leading-relaxed">
-              Connect with our Dhaka operational team today for rate inquiries, vessel schedules, customs advisory, or dedicated freight space allocations.
+              Connect with our Hong Kong operational team today for rate inquiries, vessel schedules, customs advisory, or dedicated freight space allocations.
             </p>
           </div>
 

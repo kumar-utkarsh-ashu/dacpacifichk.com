@@ -12,8 +12,8 @@ import {
 import { companyInfo } from "@/data/company-info";
 
 export const metadata = {
-  title: "About Us | DAC Pacific - Dhaka Logistics Division",
-  description: "Company overview, vision, mission, core values, and international freight forwarding network of DAC Pacific Dhaka division.",
+  title: "About Us | DAC Pacific Limited - Hong Kong & China Logistics",
+  description: "Company overview, vision, mission, core values, and international freight forwarding network of DAC Pacific Limited.",
 };
 
 export default function AboutPage() {
@@ -28,10 +28,10 @@ export default function AboutPage() {
               Corporate Profile & Network
             </span>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight">
-              About DAC Pacific
+              About DAC Pacific Limited
             </h1>
             <p className="text-base sm:text-lg text-slate-soft leading-relaxed">
-              Serving as a reliable gateway between Bangladesh manufacturing hubs and international consuming markets through disciplined freight forwarding execution.
+              Serving as a reliable gateway between Hong Kong &amp; China manufacturing hubs and international consuming markets through disciplined freight forwarding execution.
             </p>
           </div>
         </div>
@@ -47,17 +47,17 @@ export default function AboutPage() {
                   Company Overview
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-navy">
-                  Strategic Freight Forwarding From Dhaka, Bangladesh
+                  Strategic Freight Forwarding From Hong Kong &amp; China
                 </h2>
                 <div className="w-14 h-1 bg-crimson rounded-full"></div>
               </div>
 
               <p className="text-base text-slate-600 leading-relaxed">
-                DAC Pacific (Dhaka Logistics Division) was established with a singular focus: to provide exporters, importers, and international forwarders with a dependable, transparent logistics partner based directly in Bangladesh.
+                DAC Pacific Limited was established with a singular focus: to provide exporters, importers, and international forwarders with a dependable, transparent logistics partner headquartered in Hong Kong.
               </p>
 
               <p className="text-base text-slate-600 leading-relaxed">
-                Headquartered in Dhaka in close proximity to Hazrat Shahjalal International Airport (DAC), our operational division coordinates air cargo dispatches, ocean container shipments via Chittagong port, bonded CFS warehousing, and full-scale customs brokerage. We understand the high-stakes requirements of Ready-Made Garments (RMG), knitwear, leather, and consumer goods supply chains where meeting sailing dates and flight departures is non-negotiable.
+                Headquartered in Kowloon Bay, Hong Kong in close proximity to Hong Kong International Airport (HKG), our operational team coordinates air cargo dispatches, ocean container shipments via Hong Kong, Shenzhen, and Guangdong ports, bonded CFS warehousing, and full-scale customs brokerage. We understand the high-stakes requirements of Ready-Made Garments (RMG), knitwear, electronics, and consumer goods supply chains where meeting sailing dates and flight departures is non-negotiable.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
@@ -70,13 +70,13 @@ export default function AboutPage() {
                 <div className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-crimson mt-0.5 shrink-0" />
                   <span className="text-sm font-semibold text-navy">
-                    Direct Feeder Connections via Chittagong Port
+                    Direct Liner Connections via Hong Kong, Shenzhen &amp; Guangdong Ports
                   </span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-crimson mt-0.5 shrink-0" />
                   <span className="text-sm font-semibold text-navy">
-                    Licensed ASYCUDA Customs Brokers
+                    Licensed HK C&amp;ED &amp; China Customs Brokers
                   </span>
                 </div>
                 <div className="flex items-start gap-2.5">
@@ -93,19 +93,19 @@ export default function AboutPage() {
                 <div className="rounded-lg overflow-hidden h-40 border border-surface-border relative shadow-xs">
                   <img
                     src="/images/armach/container-banner.jpg"
-                    alt="DAC Pacific Dhaka Logistics Operations"
+                    alt="DAC Pacific Limited Hong Kong Logistics Operations"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-navy-dark/70 via-transparent to-transparent"></div>
                   <span className="absolute bottom-2.5 left-3 text-[11px] font-bold text-white uppercase tracking-wider">
-                    Dhaka Division Operations Gateway
+                    Hong Kong &amp; China Operations Gateway
                   </span>
                 </div>
 
                 <div className="flex items-center gap-3 border-b border-surface-border pb-4">
                   <Building className="w-8 h-8 text-crimson" />
                   <div>
-                    <h3 className="text-lg font-bold text-navy">Dhaka Division Credentials</h3>
+                    <h3 className="text-lg font-bold text-navy">Hong Kong Office Credentials</h3>
                     <p className="text-xs text-slate-muted">Operational center parameters</p>
                   </div>
                 </div>
@@ -113,19 +113,19 @@ export default function AboutPage() {
                 <div className="space-y-3 text-sm text-slate-600">
                   <div className="flex justify-between py-1.5 border-b border-surface-border">
                     <span className="font-semibold text-navy">Operational Hub</span>
-                    <span>Uttara, Dhaka, Bangladesh</span>
+                    <span>Kowloon Bay, Hong Kong</span>
                   </div>
                   <div className="flex justify-between py-1.5 border-b border-surface-border">
                     <span className="font-semibold text-navy">Airport Proximity</span>
-                    <span>10 Mins from DAC Cargo Terminal</span>
+                    <span>20 Mins from HKG Cargo Terminal</span>
                   </div>
                   <div className="flex justify-between py-1.5 border-b border-surface-border">
-                    <span className="font-semibold text-navy">Sea Port Gateway</span>
-                    <span>Chittagong Port & Mongla Port</span>
+                    <span className="font-semibold text-navy">Sea Port Gateways</span>
+                    <span>Hong Kong, Shenzhen &amp; Guangdong Ports</span>
                   </div>
                   <div className="flex justify-between py-1.5 border-b border-surface-border">
                     <span className="font-semibold text-navy">Customs Clearance</span>
-                    <span>Airport, Seaport & Kamalapur ICD</span>
+                    <span>Airports, Seaports &amp; Bonded CFS</span>
                   </div>
                   <div className="flex justify-between py-1.5">
                     <span className="font-semibold text-navy">Operations Desk</span>
@@ -137,7 +137,7 @@ export default function AboutPage() {
                   href="/contact#inquiry"
                   className="block text-center w-full bg-crimson hover:bg-crimson-hover text-white font-bold text-sm py-3 rounded-md shadow-sm transition-colors"
                 >
-                  CONTACT DHAKA OFFICE
+                  CONTACT HONG KONG OFFICE
                 </Link>
               </div>
             </div>
@@ -166,12 +166,12 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-bold text-navy">Our Vision</h3>
               <p className="text-base text-slate-600 leading-relaxed">
-                To be the logistics partner of choice for Bangladesh international commerce, recognized globally for operational agility, uncompromising cargo integrity, and tech-enabled supply chain transparency.
+                To be the logistics partner of choice for Hong Kong &amp; China international commerce, recognized globally for operational agility, uncompromising cargo integrity, and tech-enabled supply chain transparency.
               </p>
               <ul className="space-y-2 pt-2 text-sm text-slate-600">
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-crimson shrink-0" />
-                  <span>Benchmark standards in Bangladesh cargo forwarding</span>
+                  <span>Benchmark standards in Hong Kong &amp; China cargo forwarding</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-crimson shrink-0" />
@@ -246,7 +246,7 @@ export default function AboutPage() {
                 INTERNATIONAL FREIGHT FORWARDING NETWORK
               </h2>
               <p className="text-base text-slate-soft leading-relaxed">
-                As part of an established international logistics alliance, DAC Pacific provides frictionless cargo handover across 120+ ports and airports worldwide. We collaborate with accredited agents in key trading partner regions.
+                As part of an established international logistics alliance, DAC Pacific Limited provides frictionless cargo handover across 120+ ports and airports worldwide. We collaborate with accredited agents in key trading partner regions.
               </p>
 
               <div className="space-y-3 text-sm text-slate-soft">
@@ -264,7 +264,7 @@ export default function AboutPage() {
                 </div>
                 <div className="flex items-center gap-3">
                   <Globe2 className="w-5 h-5 text-crimson shrink-0" />
-                  <span>Asia-Pacific: Singapore, Hong Kong, Shanghai, Tokyo, Bangkok</span>
+                  <span>Asia-Pacific: Singapore, Japan, Shanghai, Tokyo, Bangkok</span>
                 </div>
               </div>
 
@@ -303,7 +303,7 @@ export default function AboutPage() {
                   <div className="p-4 rounded-lg bg-white/5 border border-white/5 space-y-1">
                     <span className="text-2xl font-black text-crimson">100%</span>
                     <h4 className="text-xs font-bold text-white uppercase">Compliance</h4>
-                    <p className="text-xs text-slate-400">ASYCUDA World certified</p>
+                    <p className="text-xs text-slate-400">HK C&amp;ED &amp; China Customs certified</p>
                   </div>
                 </div>
               </div>

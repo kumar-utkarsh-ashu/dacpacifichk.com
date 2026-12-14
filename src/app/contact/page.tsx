@@ -24,7 +24,7 @@ export default function ContactPage() {
     email: "",
     phone: "",
     serviceType: "air-freight",
-    originPort: "Dhaka (DAC)",
+    originPort: "Hong Kong (HKG)",
     destinationPort: "",
     cargoDetails: "",
     message: "",
@@ -69,7 +69,7 @@ export default function ContactPage() {
           email: "",
           phone: "",
           serviceType: "air-freight",
-          originPort: "Dhaka (DAC)",
+          originPort: "Hong Kong (HKG)",
           destinationPort: "",
           cargoDetails: "",
           message: "",
@@ -80,7 +80,7 @@ export default function ContactPage() {
       }
     } catch {
       setStatus("error");
-      setStatusMessage("Network error communicating with the server. Please email dinesh@dacpacific.com directly.");
+      setStatusMessage("Network error communicating with the server. Please email info@dacpacific.com directly.");
     }
   };
 
@@ -92,13 +92,13 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl space-y-3">
             <span className="text-xs font-bold uppercase tracking-widest text-crimson block">
-              Direct Dhaka Logistics Operations Desk
+              Direct Hong Kong Logistics Operations Desk
             </span>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight">
-              Contact Us & Request a Quote
+              Contact Us &amp; Request a Quote
             </h1>
             <p className="text-base sm:text-lg text-slate-soft leading-relaxed">
-              Reach our Dhaka division directly for rate inquiries, vessel schedules, customs clearance consultation, and space booking.
+              Reach our Hong Kong office directly for rate inquiries, vessel schedules, customs clearance consultation, and space booking.
             </p>
           </div>
         </div>
@@ -114,11 +114,11 @@ export default function ContactPage() {
                 Office Information
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-navy">
-                Dhaka Division Hub
+                Hong Kong Office
               </h2>
               <div className="w-14 h-1 bg-crimson rounded-full"></div>
               <p className="text-sm text-slate-muted leading-relaxed">
-                Our logistics coordinators are available during standard Bangladesh business days to handle all commercial inquiries, space allocations, and customs clearance procedures.
+                Our logistics coordinators are available Monday to Saturday (HKT) to handle all commercial inquiries, space allocations, and customs clearance procedures.
               </p>
             </div>
 
@@ -133,7 +133,7 @@ export default function ContactPage() {
                   <h3 className="text-sm font-bold text-navy">Office Location</h3>
                   <p className="text-xs text-slate-600 mt-1 font-medium">{companyInfo.address.line1}</p>
                   <p className="text-xs text-slate-600">{companyInfo.address.line2}</p>
-                  <p className="text-xs text-slate-600">{companyInfo.address.city} - {companyInfo.address.postalCode}, {companyInfo.address.country}</p>
+                  <p className="text-xs text-slate-600">{companyInfo.address.city}, {companyInfo.address.country}</p>
                   <p className="text-[11px] text-slate-500 mt-1 font-semibold">{companyInfo.address.airportDistance}</p>
                 </div>
               </div>
@@ -151,7 +151,8 @@ export default function ContactPage() {
                   >
                     {companyInfo.phoneDisplay}
                   </a>
-                  <p className="text-xs text-slate-muted mt-0.5">Sunday to Thursday: 9:00 AM - 6:00 PM BST</p>
+                  <p className="text-xs text-slate-muted mt-0.5">Fax: {companyInfo.faxDisplay}</p>
+                  <p className="text-xs text-slate-muted mt-0.5">Monday to Saturday: 9:00 AM - 6:00 PM HKT</p>
                 </div>
               </div>
 
@@ -167,12 +168,6 @@ export default function ContactPage() {
                     className="text-sm font-bold text-crimson hover:underline block mt-1"
                   >
                     {companyInfo.inquiryEmail}
-                  </a>
-                  <a
-                    href={`mailto:${companyInfo.generalEmail}`}
-                    className="text-xs text-slate-muted block mt-0.5 hover:text-navy"
-                  >
-                    {companyInfo.generalEmail}
                   </a>
                 </div>
               </div>
@@ -198,12 +193,12 @@ export default function ContactPage() {
             <div className="rounded-xl overflow-hidden border border-surface-border shadow-xs h-40 relative">
               <img
                 src="/images/armach/contact-right.jpg"
-                alt="DAC Pacific Dhaka Contact Desk"
+                alt="DAC Pacific Limited Hong Kong Contact Desk"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-navy-dark/70 via-transparent to-transparent"></div>
               <span className="absolute bottom-2.5 left-3 text-xs font-bold text-white uppercase tracking-wider">
-                Dhaka Operations Customer Support
+                Hong Kong Operations Customer Support
               </span>
             </div>
 
@@ -215,19 +210,19 @@ export default function ContactPage() {
               <div className="grid grid-cols-2 gap-3 text-xs text-slate-soft">
                 <div className="flex items-center gap-1.5">
                   <Plane className="w-4 h-4 text-crimson" />
-                  <span>DAC Airport Cargo</span>
+                  <span>HKG Airport Cargo</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Ship className="w-4 h-4 text-crimson" />
-                  <span>Chittagong Port (CTG)</span>
+                  <span>Hong Kong Port</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Building2 className="w-4 h-4 text-crimson" />
-                  <span>Kamalapur ICD Dhaka</span>
+                  <span>Shenzhen Port</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-crimson" />
-                  <span>Mongla Sea Port</span>
+                  <span>Guangdong Ports</span>
                 </div>
               </div>
             </div>
@@ -244,7 +239,7 @@ export default function ContactPage() {
                   Send Your Freight Inquiry
                 </h3>
                 <p className="text-xs text-slate-muted">
-                  All submissions are automatically routed directly to <span className="font-semibold text-navy">dinesh@dacpacific.com</span> for priority rate calculation.
+                  All submissions are automatically routed directly to <span className="font-semibold text-navy">info@dacpacific.com</span> for priority rate calculation.
                 </p>
               </div>
 
@@ -377,7 +372,7 @@ export default function ContactPage() {
                       name="originPort"
                       value={formData.originPort}
                       onChange={handleChange}
-                      placeholder="e.g. Dhaka (DAC) or CTG"
+                      placeholder="e.g. Hong Kong (HKG) or Shenzhen"
                       className="w-full px-3.5 py-2.5 bg-surface-light border border-surface-border rounded-lg text-sm text-navy placeholder:text-slate-muted focus:outline-none focus:ring-2 focus:ring-crimson/20 focus:border-crimson"
                     />
                   </div>
@@ -424,7 +419,7 @@ export default function ContactPage() {
                     rows={4}
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Please specify shipment deadline, special handling needs, or questions for our Dhaka operations desk..."
+                    placeholder="Please specify shipment deadline, special handling needs, or questions for our Hong Kong operations desk..."
                     className="w-full px-3.5 py-2.5 bg-surface-light border border-surface-border rounded-lg text-sm text-navy placeholder:text-slate-muted focus:outline-none focus:ring-2 focus:ring-crimson/20 focus:border-crimson"
                   ></textarea>
                 </div>
@@ -457,14 +452,14 @@ export default function ContactPage() {
           <div className="bg-surface-light p-4 border-b border-surface-border flex items-center justify-between">
             <div className="flex items-center gap-2 text-xs font-bold text-navy">
               <MapPin className="w-4 h-4 text-crimson" />
-              <span>Dhaka Division Location Reference: Uttara Sector 3, Dhaka</span>
+              <span>Hong Kong Office: 308-309 Wing Fat Industrial Building, 12 Wang Tai Road, Kowloon Bay, Kowloon</span>
             </div>
-            <span className="text-[11px] text-slate-muted">Hazrat Shahjalal International Airport (DAC) Corridor</span>
+            <span className="text-[11px] text-slate-muted">Hong Kong International Airport (HKG) &amp; Greater Bay Area Corridor</span>
           </div>
           <div className="w-full h-80 bg-slate-200">
             <iframe
-              title="DAC Pacific Dhaka Location Map"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14602.700301980838!2d90.3900!3d23.8683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c4217143f2a1%3A0x6b8030f1d1d86d5e!2sUttara%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1700000000000!5m2!1sen!2sbd"
+              title="DAC Pacific Limited Hong Kong Location Map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3690.6948!2d114.2055!3d22.3235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34040147f9e5a8d1%3A0x6a9d9b7c8e5f1a2b!2s12%20Wang%20Tai%20Rd%2C%20Kowloon%20Bay%2C%20Hong%20Kong!5e0!3m2!1sen!2shk!4v1700000000000!5m2!1sen!2shk"
               width="100%"
               height="100%"
               style={{ border: 0 }}

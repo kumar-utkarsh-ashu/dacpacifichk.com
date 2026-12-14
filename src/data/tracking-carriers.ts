@@ -16,7 +16,7 @@ export const carriersList: Carrier[] = [
     code: "MAEU",
     trackingUrl: "https://www.maersk.com/tracking/",
     formatGuide: "Container No (e.g. MSKU1234567) or Bill of Lading",
-    description: "Global container logistics leader operating regular sailings from Chittagong port.",
+    description: "Global container logistics leader operating regular sailings from Hong Kong, Shenzhen & Guangdong ports.",
   },
   {
     id: "msc",
@@ -25,7 +25,7 @@ export const carriersList: Carrier[] = [
     code: "MSCU",
     trackingUrl: "https://www.msc.com/en/track-a-shipment",
     formatGuide: "Container No (e.g. MEDU1234567) or Booking Number",
-    description: "Worldwide container shipping connectivity linking Bangladesh to European and American hubs.",
+    description: "Worldwide container shipping connectivity linking Hong Kong & China to European and American hubs.",
   },
   {
     id: "cma-cgm",
@@ -79,7 +79,7 @@ export const carriersList: Carrier[] = [
     code: "YMLU",
     trackingUrl: "https://www.yangming.com/e-service/track_trace/track_trace_cargo_tracking.aspx",
     formatGuide: "Container No or Booking Reference",
-    description: "Established container transit lines linking Chittagong to key global transshipment hubs.",
+    description: "Established container transit lines linking Hong Kong & China to key global transshipment hubs.",
   },
   {
     id: "emirates-skycargo",
@@ -88,7 +88,7 @@ export const carriersList: Carrier[] = [
     code: "176",
     trackingUrl: "https://www.skycargo.com/",
     formatGuide: "AWB Format: 176-XXXXXXXX (Prefix: 176)",
-    description: "Extensive daily widebody air freight capacity from Hazrat Shahjalal International Airport (DAC).",
+    description: "Extensive daily widebody air freight capacity from Hong Kong International Airport (HKG).",
   },
   {
     id: "qatar-cargo",
@@ -97,7 +97,7 @@ export const carriersList: Carrier[] = [
     code: "157",
     trackingUrl: "https://www.qrcargo.com/",
     formatGuide: "AWB Format: 157-XXXXXXXX (Prefix: 157)",
-    description: "Global air freight network connecting Dhaka to Europe, Americas, and Middle East via Doha.",
+    description: "Global air freight network connecting Hong Kong to Europe, Americas, and Middle East via Doha.",
   },
   {
     id: "biman-cargo",
@@ -106,7 +106,7 @@ export const carriersList: Carrier[] = [
     code: "099",
     trackingUrl: "https://www.biman-airlines.com/",
     formatGuide: "AWB Format: 099-XXXXXXXX (Prefix: 099)",
-    description: "National flag carrier offering scheduled international freight services from Dhaka.",
+    description: "National flag carrier offering scheduled international freight services across Asia-Pacific.",
   },
   {
     id: "turkish-cargo",
@@ -115,7 +115,7 @@ export const carriersList: Carrier[] = [
     code: "235",
     trackingUrl: "https://www.turkishcargo.com.tr/en/online-services/shipment-tracking",
     formatGuide: "AWB Format: 235-XXXXXXXX (Prefix: 235)",
-    description: "Strategic air freight hub linking Bangladesh directly to Central Asia, Europe, and Africa.",
+    description: "Strategic air freight hub linking Hong Kong & China directly to Central Asia, Europe, and Africa.",
   },
   {
     id: "saudia-cargo",
@@ -124,7 +124,7 @@ export const carriersList: Carrier[] = [
     code: "065",
     trackingUrl: "https://www.saudiacargo.com/",
     formatGuide: "AWB Format: 065-XXXXXXXX (Prefix: 065)",
-    description: "Dedicated freighter and passenger cargo capacity connecting Dhaka with the Middle East and EU.",
+    description: "Dedicated freighter and passenger cargo capacity connecting Hong Kong with the Middle East and EU.",
   },
   {
     id: "singapore-cargo",
@@ -133,7 +133,7 @@ export const carriersList: Carrier[] = [
     code: "618",
     trackingUrl: "https://www.siacargo.com/",
     formatGuide: "AWB Format: 618-XXXXXXXX (Prefix: 618)",
-    description: "High-reliability premium air cargo connecting Bangladesh to Southeast Asia and Australasia.",
+    description: "High-reliability premium air cargo connecting Hong Kong to Southeast Asia and Australasia.",
   },
   {
     id: "dhl",

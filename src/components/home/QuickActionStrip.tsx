@@ -15,7 +15,7 @@ export default function QuickActionStrip() {
             </div>
             <div className="flex-1">
               <h4 className="text-sm font-bold text-navy">Request a Freight Quote</h4>
-              <p className="text-xs text-slate-muted">Direct routing to Dhaka logistics team</p>
+              <p className="text-xs text-slate-muted">Direct routing to Hong Kong logistics team</p>
             </div>
             <Link
               href="/contact#inquiry"
@@ -44,7 +44,7 @@ export default function QuickActionStrip() {
             </Link>
           </div>
 
-          {/* Action 3: Dhaka Operational Support */}
+          {/* Action 3: Hong Kong Operational Support */}
           <div className="flex items-center gap-3.5 py-2 md:py-0 md:pl-4">
             <div className="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
               <Phone className="w-5 h-5" />

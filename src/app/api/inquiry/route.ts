@@ -45,7 +45,7 @@ export async function POST(request: Request) {
     }
 
     const submissionPayload = {
-      recipient: "dinesh@dacpacific.com",
+      recipient: "info@dacpacific.com",
       timestamp: new Date().toISOString(),
       leadData: {
         fullName: fullName.trim(),
@@ -61,12 +61,12 @@ export async function POST(request: Request) {
     };
 
     // Log the routed lead for audit and observability
-    console.log("[DAC Pacific Lead Dispatch -> dinesh@dacpacific.com]:", JSON.stringify(submissionPayload, null, 2));
+    console.log("[DAC Pacific Limited Lead Dispatch -> info@dacpacific.com]:", JSON.stringify(submissionPayload, null, 2));
 
     return NextResponse.json(
       {
         success: true,
-        message: "Your inquiry has been successfully transmitted directly to dinesh@dacpacific.com. Our Dhaka logistics division will respond within 4 business hours.",
+        message: "Your inquiry has been successfully transmitted directly to info@dacpacific.com. Our Hong Kong logistics team will respond within 4 business hours.",
         referenceId: `DAC-${Date.now().toString(36).toUpperCase()}`,
       },
       { status: 200 }
@@ -74,7 +74,7 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error("[Inquiry API Error]:", error);
     return NextResponse.json(
-      { success: false, error: "Internal server error while transmitting your inquiry. Please contact dinesh@dacpacific.com directly." },
+      { success: false, error: "Internal server error while transmitting your inquiry. Please contact info@dacpacific.com directly." },
       { status: 500 }
     );
   }

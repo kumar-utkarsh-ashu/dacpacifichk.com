@@ -5,14 +5,16 @@
 - Project Name: DAC Pacific (Dhaka Logistics Division) Corporate Website
 - Domain: dacpacifichk.com
 - Benchmark: Armach Logistics Limited (armachbd.com)
-- Current Status: Phase 1 Planning (No code written yet)
-- Current Plan Version: 1.3.0
+- Current Status: Phase 2 Design & Approval (2 UI/UX Versions + Favicon + MOBRILZ Credit)
+- Current Plan Version: 1.5.0
 
 ## Version History
 - Version 1.0.0: Initial comprehensive master plan and architecture documentation created based on Scope of Work (SOW v4).
 - Version 1.1.0: Task 01 executed. Next.js 14 App Router, Tailwind CSS, TypeScript, and core dependencies (lucide-react, clsx, tailwind-merge) initialized and verified with successful production build.
 - Version 1.2.0: Full implementation and testing of all core modules (Universal Header/Footer, Home, About, Services, Tracking Directory, Contact with lead capture API routing to dinesh@dacpacific.com). Verified with clean production build and live HTTP 200 responses on all routes.
 - Version 1.3.0: Crawled benchmark assets from armachbd.com (sliders, welcome, banners, partner logos, gallery). Designed official DAC Pacific brand SVG logo. Integrated real logistics images across Header, Footer, HeroSlider, ExecutiveWelcome, ServicesSummary, CargoGallery, PartnerLogos, and ContactDesk. Verified with clean production build and dev server HTTP 200.
+- Version 1.4.0: Dec 14, 2026 client meeting pivot (Dinesh Chhugani). Pivoting branding and operations from Dhaka/Bangladesh to DAC Pacific Limited (Hong Kong & China: Kowloon Bay HQ, HKG Airport, Hong Kong / Shenzhen / Guangdong Ports, Mon-Sat 9:00 AM - 6:00 PM HKT, info@dacpacific.com, +852-27986213, Fax +852-27987151, removing Bengal Meat, replacing HK with Japan in Asia-Pacific destinations).
+- Version 1.5.0: Design & Approval Checklist implementation. Added 2 distinct UI/UX design versions via DesignProvider + URL query (?design=v1 Classic Maritime Navy/Crimson vs ?design=v2 Modern Executive Bento Teal/Amber) + floating DesignSwitcher, custom DAC SVG favicon (src/app/icon.svg), and mandatory footer credit "Designed and Developed by MOBRILZ.com".
 
 ## Project Framework: I-M-E-T Structure
 - I (Input): Client SOW requirements, armachbd.com benchmark layout, Dhaka logistics domain requirements, lead capture specifications routing to dinesh@dacpacific.com.

@@ -39,7 +39,7 @@ export default function Header() {
             </div>
             <div className="hidden md:flex items-center gap-1.5">
               <span className="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
-              <span>Dhaka Division Operations Active</span>
+              <span>Hong Kong Operations Active</span>
             </div>
           </div>
           <div className="flex items-center space-x-4">
@@ -220,7 +220,7 @@ export default function Header() {
             <a
               href={`tel:${companyInfo.phoneRaw}`}
               className="p-2 text-navy hover:text-crimson rounded-md border border-surface-border"
-              title="Call Dhaka Office"
+              title="Call Hong Kong Office"
             >
               <Phone className="w-5 h-5" />
             </a>

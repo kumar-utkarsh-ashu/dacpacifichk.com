@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, Plane, Ship, Truck, ArrowRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, Plane, Ship, Truck, ArrowRight, Globe2, Clock, ShieldCheck } from "lucide-react";
+import { useDesign } from "@/context/DesignContext";
 
 interface Slide {
   id: number;
@@ -23,7 +24,7 @@ const slides: Slide[] = [
     id: 1,
     tagline: "INTERNATIONAL AIR CARGO SOLUTIONS",
     heading: "MAKE YOUR BUSINESS SOAR HIGH",
-    description: "Scheduled and charter air freight connecting Dhaka (DAC) directly to European, North American, and Asian commercial gateways with rapid customs transit.",
+    description: "Scheduled and charter air freight connecting Hong Kong (HKG) and China airports directly to European, North American, and Asian commercial gateways with rapid customs transit.",
     icon: <Plane className="w-8 h-8 text-crimson" />,
     image: "/images/armach/slider01.jpg",
     bgGradient: "from-navy-dark/95 via-navy/90 to-slate-marine/80",
@@ -36,7 +37,7 @@ const slides: Slide[] = [
     id: 2,
     tagline: "GLOBAL CONTAINER LINER LOGISTICS",
     heading: "AN OCEAN OF POSSIBILITIES",
-    description: "Cost-effective FCL and LCL containerized ocean freight from Chittagong and Mongla ports with dedicated carrier space agreements worldwide.",
+    description: "Cost-effective FCL and LCL containerized ocean freight from Hong Kong, Shenzhen, and Guangdong ports with dedicated carrier space agreements worldwide.",
     icon: <Ship className="w-8 h-8 text-crimson" />,
     image: "/images/armach/slider02.jpg",
     bgGradient: "from-[#081C33]/95 via-navy/90 to-[#184E77]/80",
@@ -49,18 +50,19 @@ const slides: Slide[] = [
     id: 3,
     tagline: "SUPPLY CHAIN & INLAND INTEGRATION",
     heading: "WE HANDLE WITH CARE",
-    description: "Secure bonded warehousing, Container Freight Station (CFS) operations, and heavy trailer fleets bridging Bangladesh industrial corridors to major ports.",
+    description: "Secure bonded warehousing, Container Freight Station (CFS) operations, and cross-border trailer fleets bridging Hong Kong & Greater Bay Area industrial corridors to major ports.",
     icon: <Truck className="w-8 h-8 text-crimson" />,
     image: "/images/armach/slider03.jpg",
     bgGradient: "from-navy/95 via-[#103A63]/90 to-slate-marine/80",
     primaryCtaText: "INLAND & WAREHOUSING",
     primaryCtaLink: "/services#warehousing-inland",
-    secondaryCtaText: "CONTACT DHAKA TEAM",
+    secondaryCtaText: "CONTACT HONG KONG TEAM",
     secondaryCtaLink: "/contact",
   },
 ];
 
 export default function HeroSlider() {
+  const { isV2 } = useDesign();
   const [currentSlide, setCurrentSlide] = useState(0);
 
   useEffect(() => {
@@ -79,6 +81,92 @@ export default function HeroSlider() {
   };
 
   const active = slides[currentSlide];
+
+  if (isV2) {
+    return (
+      <section className="relative w-full bg-navy-dark text-white overflow-hidden border-b border-white/10">
+        <div className="absolute inset-0 bg-[radial-gradient(#ffffff12_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none"></div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7 space-y-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-crimson/20 border border-crimson/40 text-xs font-bold uppercase tracking-widest text-teal-200">
+                <Globe2 className="w-3.5 h-3.5 text-crimson" />
+                <span>DAC Pacific Limited | Hong Kong &amp; China</span>
+              </div>
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08]">
+                Precision Freight Across{" "}
+                <span className="text-crimson">Hong Kong</span> &amp; Greater Bay Area
+              </h1>
+              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+                Scheduled air cargo via HKG, FCL/LCL ocean freight from Hong Kong, Shenzhen, and Guangdong ports, licensed HK C&amp;ED &amp; China customs brokerage, and bonded CFS warehousing.
+              </p>
+              <div className="flex flex-wrap items-center gap-4 pt-2">
+                <Link
+                  href="/contact#inquiry"
+                  className="bg-crimson hover:bg-crimson-hover text-white font-bold px-6 py-3.5 rounded-lg shadow-lg transition-all flex items-center gap-2 text-sm"
+                >
+                  <span>REQUEST FREIGHT QUOTE</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  href="/services"
+                  className="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3.5 rounded-lg border border-white/20 transition-all text-sm"
+                >
+                  EXPLORE SERVICES
+                </Link>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 space-y-4">
+              <div className="rounded-2xl overflow-hidden border border-white/15 bg-white/5 backdrop-blur-md shadow-2xl">
+                <div className="relative h-48">
+                  <img
+                    src={active.image}
+                    alt={active.heading}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-navy-dark via-navy-dark/30 to-transparent"></div>
+                  <span className="absolute bottom-3 left-4 text-[11px] font-bold uppercase tracking-widest text-teal-300">
+                    Active Gateways: HKG | HK | Shenzhen | Guangdong
+                  </span>
+                </div>
+                <div className="p-5 grid grid-cols-2 gap-3 text-xs">
+                  <div className="bg-white/5 rounded-lg p-3 border border-white/10">
+                    <div className="flex items-center gap-1.5 text-teal-300 font-bold mb-1">
+                      <Plane className="w-3.5 h-3.5" />
+                      <span>Air Hub</span>
+                    </div>
+                    <p className="text-slate-200 font-semibold">HKG International Airport</p>
+                  </div>
+                  <div className="bg-white/5 rounded-lg p-3 border border-white/10">
+                    <div className="flex items-center gap-1.5 text-teal-300 font-bold mb-1">
+                      <Ship className="w-3.5 h-3.5" />
+                      <span>Sea Gateways</span>
+                    </div>
+                    <p className="text-slate-200 font-semibold">HK, Shenzhen &amp; Guangdong</p>
+                  </div>
+                  <div className="bg-white/5 rounded-lg p-3 border border-white/10">
+                    <div className="flex items-center gap-1.5 text-teal-300 font-bold mb-1">
+                      <Clock className="w-3.5 h-3.5" />
+                      <span>HKT Hours</span>
+                    </div>
+                    <p className="text-slate-200 font-semibold">Mon-Sat 9:00 AM - 6:00 PM</p>
+                  </div>
+                  <div className="bg-white/5 rounded-lg p-3 border border-white/10">
+                    <div className="flex items-center gap-1.5 text-teal-300 font-bold mb-1">
+                      <ShieldCheck className="w-3.5 h-3.5" />
+                      <span>Direct Desk</span>
+                    </div>
+                    <p className="text-slate-200 font-semibold">info@dacpacific.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section className="relative w-full overflow-hidden min-h-[520px] md:min-h-[580px] lg:min-h-[640px] flex items-center bg-navy-dark">
