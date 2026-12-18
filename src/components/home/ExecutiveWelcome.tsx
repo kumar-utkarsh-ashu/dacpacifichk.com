@@ -25,7 +25,7 @@ export default function ExecutiveWelcome() {
             </p>
 
             <p className="text-base text-slate-600 leading-relaxed">
-              With deep expertise in Ready-Made Garments (RMG), textiles, electronics, and commercial cargo export procedures, we ensure hassle-free customs clearance, space protection during peak shipping cycles, and continuous cargo visibility from factory departure to destination port arrival.
+              With deep expertise in Electronics, Toys, Highvalue Garments and Commercial Goods, we ensure hassle-free customs clearance, space protection during peak shipping cycles, and continuous cargo visibility from factory departure to destination port arrival.
             </p>
 
             {/* Feature Highlights Grid */}
@@ -131,6 +131,9 @@ export default function ExecutiveWelcome() {
                 <span className="text-[11px] text-slate-muted block">Direct Operations Desk</span>
                 <span className="text-sm font-extrabold text-navy block mt-0.5">
                   {companyInfo.phoneDisplay}
+                </span>
+                <span className="text-xs font-bold text-black block mt-0.5">
+                  Fax: {companyInfo.faxDisplay}
                 </span>
                 <span className="text-xs text-crimson font-medium block mt-0.5">
                   {companyInfo.inquiryEmail}

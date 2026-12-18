@@ -44,7 +44,7 @@ export default function AboutPage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="space-y-2">
                 <span className="text-xs font-bold uppercase tracking-widest text-crimson block">
-                  Company Overview
+                  Company Profile
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-navy">
                   Strategic Freight Forwarding From Hong Kong &amp; China
@@ -53,18 +53,18 @@ export default function AboutPage() {
               </div>
 
               <p className="text-base text-slate-600 leading-relaxed">
-                DAC Pacific Limited was established with a singular focus: to provide exporters, importers, and international forwarders with a dependable, transparent logistics partner headquartered in Hong Kong.
+                DAC Pacific Limited in Logistics Division was established with a singular focus: to provide exporters, importers, and international forwarders with a dependable, transparent logistics partner headquartered in Hong Kong.
               </p>
 
               <p className="text-base text-slate-600 leading-relaxed">
-                Headquartered in Kowloon Bay, Hong Kong in close proximity to Hong Kong International Airport (HKG), our operational team coordinates air cargo dispatches, ocean container shipments via Hong Kong, Shenzhen, and Guangdong ports, bonded CFS warehousing, and full-scale customs brokerage. We understand the high-stakes requirements of Ready-Made Garments (RMG), knitwear, electronics, and consumer goods supply chains where meeting sailing dates and flight departures is non-negotiable.
+                Headquartered in Kowloon Bay, Hong Kong in close proximity to Hong Kong International Airport (HKG), our operational team coordinates air cargo dispatches, ocean container shipments via Hong Kong, Shenzhen, and Guangdong ports, bonded CFS warehousing, and full-scale customs brokerage. We understand the high-stakes requirements of Electronics, Toys, High value garments and consumer goods supply chains where meeting sailing dates and flight departures is non-negotiable.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                 <div className="flex items-start gap-2.5">
                   <CheckCircle2 className="w-5 h-5 text-crimson mt-0.5 shrink-0" />
                   <span className="text-sm font-semibold text-navy">
-                    Specialized RMG & Fast Fashion Air Consolidations
+                    Specialized in Electronics, Toys, High value garments and consumer goods Air Consolidations
                   </span>
                 </div>
                 <div className="flex items-start gap-2.5">
@@ -117,7 +117,7 @@ export default function AboutPage() {
                   </div>
                   <div className="flex justify-between py-1.5 border-b border-surface-border">
                     <span className="font-semibold text-navy">Airport Proximity</span>
-                    <span>20 Mins from HKG Cargo Terminal</span>
+                    <span>30 Mins from HKG Cargo Terminal</span>
                   </div>
                   <div className="flex justify-between py-1.5 border-b border-surface-border">
                     <span className="font-semibold text-navy">Sea Port Gateways</span>
@@ -127,9 +127,13 @@ export default function AboutPage() {
                     <span className="font-semibold text-navy">Customs Clearance</span>
                     <span>Airports, Seaports &amp; Bonded CFS</span>
                   </div>
-                  <div className="flex justify-between py-1.5">
+                  <div className="flex justify-between py-1.5 border-b border-surface-border">
                     <span className="font-semibold text-navy">Operations Desk</span>
                     <span className="text-crimson font-bold">{companyInfo.phoneDisplay}</span>
+                  </div>
+                  <div className="flex justify-between py-1.5">
+                    <span className="font-semibold text-navy">Fax</span>
+                    <span className="text-black font-bold">{companyInfo.faxDisplay}</span>
                   </div>
                 </div>
 

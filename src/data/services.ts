@@ -15,7 +15,7 @@ export const servicesData: ServiceItem[] = [
     id: "air-freight",
     title: "Air Freight Forwarding",
     shortDescription: "Time-critical and scheduled international air cargo solutions connecting Hong Kong & China to major global airports.",
-    fullDescription: "DAC Pacific Limited delivers fast, dependable air freight forwarding services engineered for high-value and urgent cargo. Operating out of Hong Kong International Airport (HKG) and major Greater Bay Area airports, we manage consolidations, direct airline charters, priority space allocation, and door-to-door transit for garments, electronics, pharmaceuticals, and general commercial freight.",
+    fullDescription: "DAC Pacific Limited delivers fast, dependable air freight forwarding services engineered for high-value and urgent cargo. Operating out of Hong Kong International Airport (HKG) and major Greater Bay Area airports, we manage consolidations, direct airline charters, priority space allocation, and door-to-door transit for Electronics, Toys and High value garments, Pharmaceuticals, and general commercial freight.",
     icon: "Plane",
     image: "/images/armach/air-freight-banner.jpg",
     highlights: [
@@ -71,7 +71,7 @@ export const servicesData: ServiceItem[] = [
     id: "customs-brokerage",
     title: "Customs Brokerage & Clearance",
     shortDescription: "Expert regulatory compliance, tariff classification, and speedy customs clearance across Hong Kong and China ports.",
-    fullDescription: "Navigating Hong Kong and cross-border China customs regulations requires deep institutional knowledge and rigorous compliance standards. Our licensed customs brokerage specialists handle clearance procedures at Hong Kong International Airport (HKG), Kwai Tsing Container Terminals, Shenzhen Ports, and Guangdong Ports, ensuring accurate HS code classification and timely release of export and import cargo.",
+    fullDescription: "Navigating Hong Kong and cross-border China customs regulations requires deep institutional knowledge and rigorous compliance standards. Our licensed customs brokerage specialists handle clearance procedures at Hong Kong International Airport (HKG), Kwai Tsing and Kwai Chung, ensuring accurate HS code classification and timely release of export and import cargo.",
     icon: "FileCheck",
     image: "/images/armach/container-banner.jpg",
     highlights: [

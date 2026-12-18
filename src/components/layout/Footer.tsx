@@ -17,7 +17,7 @@ import { companyInfo } from "@/data/company-info";
 
 export default function Footer() {
   return (
-    <footer className="bg-navy-dark text-slate-soft border-t border-navy-light/40">
+    <footer className="bg-navy text-slate-soft border-t border-navy-light/40">
       {/* Top Banner Accent */}
       <div className="bg-crimson h-1.5 w-full"></div>
 
@@ -159,7 +159,8 @@ export default function Footer() {
                 <div>
                   <p className="font-semibold text-white">{companyInfo.address.line1}</p>
                   <p>{companyInfo.address.line2}</p>
-                  <p>{companyInfo.address.city}, {companyInfo.address.country}</p>
+                  <p>{companyInfo.address.city}</p>
+                  <p>{companyInfo.address.country}</p>
                   <p className="text-xs text-slate-400 mt-0.5">{companyInfo.address.airportDistance}</p>
                 </div>
               </div>
@@ -172,6 +173,12 @@ export default function Footer() {
                 >
                   {companyInfo.phoneDisplay}
                 </a>
+              </div>
+
+              <div className="flex items-center gap-2.5">
+                <span className="text-xs font-bold text-black bg-white px-1.5 py-0.5 rounded">
+                  FAX: {companyInfo.faxDisplay}
+                </span>
               </div>
 
               <div className="flex items-center gap-2.5">
@@ -197,23 +204,16 @@ export default function Footer() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="bg-black/40 border-t border-navy-light/30 py-4 px-4 text-center text-xs text-slate-400">
+      <div className="bg-navy border-t border-navy-light/40 py-4 px-4 text-center text-xs text-slate-300">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
             <p>
               Copyright 2026 DAC Pacific Limited. All Rights Reserved. dacpacifichk.com
             </p>
-            <span className="hidden sm:inline text-slate-600">|</span>
+            <span className="hidden sm:inline text-slate-500">|</span>
             <p className="text-slate-300">
               Designed and Developed by{" "}
-              <a
-                href="https://mobrilz.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-bold text-white hover:text-crimson transition-colors underline underline-offset-2"
-              >
-                MOBRILZ
-              </a>
+              <span className="font-bold text-white">MOBRILZ</span>
             </p>
           </div>
           <div className="flex items-center space-x-6 text-slate-400">

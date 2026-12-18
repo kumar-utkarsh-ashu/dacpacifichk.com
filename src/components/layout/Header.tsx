@@ -51,6 +51,10 @@ export default function Header() {
               <span>{companyInfo.phoneDisplay}</span>
             </a>
             <span className="text-navy-light">|</span>
+            <span className="bg-white text-black font-bold px-1.5 py-0.5 rounded text-[11px]">
+              FAX: {companyInfo.faxDisplay}
+            </span>
+            <span className="text-navy-light">|</span>
             <a
               href={`mailto:${companyInfo.inquiryEmail}`}
               className="flex items-center gap-1.5 text-slate-soft hover:text-white transition-colors"

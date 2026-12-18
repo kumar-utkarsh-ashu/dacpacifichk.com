@@ -11,7 +11,7 @@ export default function PartnerLogos() {
     <section className="py-14 bg-white border-b border-surface-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
         <span className="text-xs font-bold uppercase tracking-widest text-slate-muted block">
-          Trusted Carrier Alliances & Interline Partners
+          Trusted Buyers and Partners
         </span>
 
         <div className="flex flex-wrap items-center justify-center gap-8 sm:gap-14 opacity-80 hover:opacity-100 transition-opacity">

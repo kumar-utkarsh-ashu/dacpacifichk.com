@@ -133,7 +133,8 @@ export default function ContactPage() {
                   <h3 className="text-sm font-bold text-navy">Office Location</h3>
                   <p className="text-xs text-slate-600 mt-1 font-medium">{companyInfo.address.line1}</p>
                   <p className="text-xs text-slate-600">{companyInfo.address.line2}</p>
-                  <p className="text-xs text-slate-600">{companyInfo.address.city}, {companyInfo.address.country}</p>
+                  <p className="text-xs text-slate-600">{companyInfo.address.city}</p>
+                  <p className="text-xs text-slate-600">{companyInfo.address.country}</p>
                   <p className="text-[11px] text-slate-500 mt-1 font-semibold">{companyInfo.address.airportDistance}</p>
                 </div>
               </div>
@@ -144,14 +145,14 @@ export default function ContactPage() {
                   <Phone className="w-5 h-5 text-crimson" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold text-navy">Direct Telephone</h3>
+                  <h3 className="text-sm font-bold text-navy">Telephone</h3>
                   <a
                     href={`tel:${companyInfo.phoneRaw}`}
                     className="text-sm font-bold text-navy hover:text-crimson block mt-1 transition-colors"
                   >
                     {companyInfo.phoneDisplay}
                   </a>
-                  <p className="text-xs text-slate-muted mt-0.5">Fax: {companyInfo.faxDisplay}</p>
+                  <p className="text-xs font-bold text-black mt-0.5">Fax: {companyInfo.faxDisplay}</p>
                   <p className="text-xs text-slate-muted mt-0.5">Monday to Saturday: 9:00 AM - 6:00 PM HKT</p>
                 </div>
               </div>
@@ -214,11 +215,11 @@ export default function ContactPage() {
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Ship className="w-4 h-4 text-crimson" />
-                  <span>Hong Kong Port</span>
+                  <span>Hong Kong Ports</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Building2 className="w-4 h-4 text-crimson" />
-                  <span>Shenzhen Port</span>
+                  <span>Shenzhen Ports</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <ShieldCheck className="w-4 h-4 text-crimson" />
@@ -438,7 +439,7 @@ export default function ContactPage() {
                   ) : (
                     <>
                       <Send className="w-4 h-4" />
-                      <span>SUBMIT INQUIRY TO DINESH@DACPACIFIC.COM</span>
+                      <span>SUBMIT INQUIRY TO INFO@DACPACIFIC.COM</span>
                     </>
                   )}
                 </button>
@@ -452,14 +453,14 @@ export default function ContactPage() {
           <div className="bg-surface-light p-4 border-b border-surface-border flex items-center justify-between">
             <div className="flex items-center gap-2 text-xs font-bold text-navy">
               <MapPin className="w-4 h-4 text-crimson" />
-              <span>Hong Kong Office: 308-309 Wing Fat Industrial Building, 12 Wang Tai Road, Kowloon Bay, Kowloon</span>
+              <span>DAC Pacific Ltd., 308-309 ,3/F, Wing Fat Industrial Building, 12 Wang Tai Road, Kowloon, Hongkong.</span>
             </div>
-            <span className="text-[11px] text-slate-muted">Hong Kong International Airport (HKG) &amp; Greater Bay Area Corridor</span>
+            <span className="text-[11px] text-slate-muted">30 Minutes from Hongkong International Airport (HKG) Cargo Terminal</span>
           </div>
           <div className="w-full h-80 bg-slate-200">
             <iframe
               title="DAC Pacific Limited Hong Kong Location Map"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3690.6948!2d114.2055!3d22.3235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34040147f9e5a8d1%3A0x6a9d9b7c8e5f1a2b!2s12%20Wang%20Tai%20Rd%2C%20Kowloon%20Bay%2C%20Hong%20Kong!5e0!3m2!1sen!2shk!4v1700000000000!5m2!1sen!2shk"
+              src="https://maps.google.com/maps?q=DAC%20Pacific%20Ltd.%2C%20308-309%2C%203%2FF%2C%20Wing%20Fat%20Industrial%20Building%2C%2012%20Wang%20Tai%20Road%2C%20Kowloon%2C%20Hong%20Kong&t=&z=17&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
