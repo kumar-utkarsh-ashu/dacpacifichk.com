@@ -27,7 +27,7 @@ const slides: Slide[] = [
     description: "Scheduled and charter air freight connecting Hong Kong (HKG) and China airports directly to European, North American, and Asian commercial gateways with rapid customs transit.",
     icon: <Plane className="w-8 h-8 text-crimson" />,
     image: "/images/armach/slider01.jpg",
-    bgGradient: "from-navy-dark/95 via-navy/90 to-slate-marine/80",
+    bgGradient: "from-navy-dark/90 via-navy/60 to-transparent",
     primaryCtaText: "EXPLORE AIR FREIGHT",
     primaryCtaLink: "/services#air-freight",
     secondaryCtaText: "REQUEST A QUOTE",
@@ -40,7 +40,7 @@ const slides: Slide[] = [
     description: "Cost-effective FCL and LCL containerized ocean freight from Hong Kong, Shenzhen, and Guangdong ports with dedicated carrier space agreements worldwide.",
     icon: <Ship className="w-8 h-8 text-crimson" />,
     image: "/images/armach/slider02.jpg",
-    bgGradient: "from-[#081C33]/95 via-navy/90 to-[#184E77]/80",
+    bgGradient: "from-[#081C33]/90 via-navy/60 to-transparent",
     primaryCtaText: "EXPLORE OCEAN FREIGHT",
     primaryCtaLink: "/services#ocean-freight",
     secondaryCtaText: "TRACK CARRIER",
@@ -53,7 +53,7 @@ const slides: Slide[] = [
     description: "Secure bonded warehousing, Container Freight Station (CFS) operations, and cross-border trailer fleets bridging Hong Kong & Greater Bay Area industrial corridors to major ports.",
     icon: <Truck className="w-8 h-8 text-crimson" />,
     image: "/images/armach/slider03.jpg",
-    bgGradient: "from-navy/95 via-[#103A63]/90 to-slate-marine/80",
+    bgGradient: "from-navy/90 via-[#103A63]/60 to-transparent",
     primaryCtaText: "INLAND & WAREHOUSING",
     primaryCtaLink: "/services#warehousing-inland",
     secondaryCtaText: "CONTACT HONG KONG TEAM",
@@ -178,7 +178,7 @@ export default function HeroSlider() {
           className="w-full h-full object-cover object-center transition-all duration-1000 transform scale-105"
         />
         {/* Dynamic Dark Gradient Overlay */}
-        <div className={`absolute inset-0 bg-gradient-to-r ${active.bgGradient} backdrop-blur-[1px]`}></div>
+        <div className={`absolute inset-0 bg-gradient-to-r ${active.bgGradient}`}></div>
         <div className="absolute inset-0 bg-[radial-gradient(#ffffff0a_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none"></div>
       </div>
 

@@ -52,6 +52,7 @@ export default function QuickActionStrip() {
             <div className="flex-1">
               <h4 className="text-sm font-bold text-navy">Operational Desk</h4>
               <p className="text-xs text-slate-muted">{companyInfo.phoneDisplay}</p>
+              <p className="text-xs font-bold text-black">Fax: {companyInfo.faxDisplay}</p>
             </div>
             <a
               href={`tel:${companyInfo.phoneRaw}`}

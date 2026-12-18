@@ -29,13 +29,18 @@ export default function CallToActionBanner() {
               <ArrowRight className="w-4 h-4" />
             </Link>
 
-            <a
-              href={`tel:${companyInfo.phoneRaw}`}
-              className="w-full sm:w-auto text-center bg-white/10 hover:bg-white/20 text-white font-semibold text-sm px-6 py-3.5 rounded-md border border-white/20 transition-all flex items-center justify-center gap-2"
-            >
-              <Phone className="w-4 h-4 text-crimson" />
-              <span>{companyInfo.phoneDisplay}</span>
-            </a>
+            <div className="flex flex-col items-center sm:items-end gap-1.5">
+              <a
+                href={`tel:${companyInfo.phoneRaw}`}
+                className="w-full sm:w-auto text-center bg-white/10 hover:bg-white/20 text-white font-semibold text-sm px-6 py-3.5 rounded-md border border-white/20 transition-all flex items-center justify-center gap-2"
+              >
+                <Phone className="w-4 h-4 text-crimson" />
+                <span>{companyInfo.phoneDisplay}</span>
+              </a>
+              <span className="bg-white text-black font-bold text-xs px-2.5 py-1 rounded">
+                Fax: {companyInfo.faxDisplay}
+              </span>
+            </div>
           </div>
         </div>
       </div>
