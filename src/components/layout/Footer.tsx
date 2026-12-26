@@ -38,6 +38,18 @@ export default function Footer() {
               <ShieldCheck className="w-4 h-4 text-crimson" />
               <span>Accredited International Freight Forwarding Network</span>
             </div>
+            <p className="text-xs text-slate-400">
+              Apparel &amp; Clothing Division:{" "}
+              <a
+                href="https://dacpacificbd.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="DAC Pacific Apparel & Clothing Division"
+                className="text-slate-200 hover:text-white underline underline-offset-2"
+              >
+                dacpacificbd.com
+              </a>
+            </p>
           </div>
 
           {/* Column 2: Quick Links */}

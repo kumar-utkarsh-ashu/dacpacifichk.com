@@ -16,6 +16,7 @@ import {
   Loader2,
 } from "lucide-react";
 import { companyInfo } from "@/data/company-info";
+import OfficeLocationMap from "@/components/contact/OfficeLocationMap";
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -448,28 +449,8 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Embedded Google Map Section */}
-        <div className="mt-16 rounded-2xl overflow-hidden border border-surface-border shadow-sm">
-          <div className="bg-surface-light p-4 border-b border-surface-border flex items-center justify-between">
-            <div className="flex items-center gap-2 text-xs font-bold text-navy">
-              <MapPin className="w-4 h-4 text-crimson" />
-              <span>DAC Pacific Ltd., 308-309 ,3/F, Wing Fat Industrial Building, 12 Wang Tai Road, Kowloon, Hongkong.</span>
-            </div>
-            <span className="text-[11px] text-slate-muted">30 Minutes from Hongkong International Airport (HKG) Cargo Terminal</span>
-          </div>
-          <div className="w-full h-80 bg-slate-200">
-            <iframe
-              title="DAC Pacific Limited Hong Kong Location Map"
-              src="https://maps.google.com/maps?q=DAC%20Pacific%20Ltd.%2C%20308-309%2C%203%2FF%2C%20Wing%20Fat%20Industrial%20Building%2C%2012%20Wang%20Tai%20Road%2C%20Kowloon%2C%20Hong%20Kong&t=&z=17&ie=UTF8&iwloc=&output=embed"
-              width="100%"
-              height="100%"
-              style={{ border: 0 }}
-              allowFullScreen={false}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            ></iframe>
-          </div>
-        </div>
+        {/* Embedded Google Map Section with Clickable DAC Pacific Ltd. Pin */}
+        <OfficeLocationMap />
       </div>
     </div>
   );

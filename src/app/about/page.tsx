@@ -12,8 +12,11 @@ import {
 import { companyInfo } from "@/data/company-info";
 
 export const metadata = {
-  title: "About Us | DAC Pacific Limited - Hong Kong & China Logistics",
-  description: "Company overview, vision, mission, core values, and international freight forwarding network of DAC Pacific Limited.",
+  title: "About Us | Hong Kong & China Logistics",
+  description: "Company profile, vision, mission, core values, and international freight forwarding network of DAC Pacific Ltd.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutPage() {

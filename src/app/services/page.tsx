@@ -13,8 +13,11 @@ import {
 import { servicesData } from "@/data/services";
 
 export const metadata = {
-  title: "Logistics Services | DAC Pacific Limited - Hong Kong & China Freight Forwarding",
-  description: "Comprehensive freight solutions including Air Freight via HKG, Ocean Container (FCL/LCL) across Hong Kong, Shenzhen & Guangdong ports, Customs Brokerage, and Bonded Warehousing.",
+  title: "Logistics Services | Hong Kong & China Freight Forwarding",
+  description: "Comprehensive freight solutions by DAC Pacific Ltd including Air Freight via HKG, Ocean Container (FCL/LCL) across Hong Kong, Shenzhen & Guangdong ports, Customs Brokerage, and Bonded Warehousing.",
+  alternates: {
+    canonical: "/services",
+  },
 };
 
 export default function ServicesPage() {
